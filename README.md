@@ -28,6 +28,25 @@ for a phone shop, in Indonesian.
 
 Result: **58/100, place 37 of 63.** Doors number 284, code **F01079**.
 
+## What the Passer-by said
+
+The Passer-by commented on all three doors, not just the opened one:
+
+- **Five Hooks Before Coffee** (the opened door) — hooks that name
+  the buyer's problem in the first line, ready for a phone seller to
+  post tonight.
+- **Tidy Stock Table** — a stock list becomes a table whose totals
+  add up, reorder order named plainly.
+- **Polite Reply Desk** — ten polite replies in a row, each a line a
+  busy owner can send without rereading.
+
+Notably, the Passer-by would have opened **Tidy Stock Table** — so
+neither the agent's bet (Polite Reply Desk) nor the human's actual
+pick (Five Hooks Before Coffee) matched the Passer-by's own choice.
+That three-way split is worth keeping in mind for the next pick: the
+door with the most checkable, totals-that-add-up work is the one a
+stranger trusts first.
+
 ## Run it
 
 ```bash

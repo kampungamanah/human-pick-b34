@@ -44,7 +44,19 @@ Doors number 284, code F01079"""
 def validate_entry(text: str) -> None:
     """Guard the bounty rules: the whole pick must fit in 1-1000
     characters and contain real (non-whitespace) content, so a blank or
-    over-long entry can never be written out silently."""
+    over-long entry can never be written out silently.
+
+    Why the 1000-char gate matters: the bounty caps the whole pick —
+    three doors, the bet, the opened door, a piece of its work, and
+    the Passer-by's score — at 1000 characters, so an entry even one
+    character over would be rejected wholesale rather than trimmed.
+    Failing loudly here, before any file is written, is deliberate:
+    a silent truncation could cut the doors number or code off the
+    end and produce a pick that looks complete but is not. On failure
+    this raises ValueError with the actual length, and main() writes
+    nothing, so a stale /output/entry.txt can never be mistaken for
+    a fresh, valid entry.
+    """
     if not 1 <= len(text) <= 1000:
         raise ValueError(f"entry must be 1-1000 chars, got {len(text)}")
     if not text.strip():
